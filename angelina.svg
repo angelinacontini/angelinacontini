@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="angelina.js">
+  <style>
+    .t { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 17px; }
+    .n { fill: #6B5CA5; }
+    .k { fill: #F2A7D8; }
+    .s { fill: #C9B8F7; }
+    .p { fill: #A99BD8; }
+    .w { fill: #FFFFFF; }
+    .cur { fill: #F2A7D8; font-size: 17px; animation: parp 1s steps(1) infinite; }
+    @keyframes parp { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+  </style>
+  <rect width="860" height="250" rx="14" fill="#1B1238"/>
+  <path d="M0 14a14 14 0 0 1 14-14h832a14 14 0 0 1 14 14v26H0z" fill="#261A4D"/>
+  <circle cx="24" cy="20" r="6" fill="#F2A7D8"/>
+  <circle cx="44" cy="20" r="6" fill="#C9B8F7"/>
+  <circle cx="64" cy="20" r="6" fill="#7B5CD6"/>
+  <text x="86" y="25" class="t" style="font-size:14px" fill="#D9CCFA">angelina.js</text>
+
+  <text x="24"  y="76"  class="t n">1</text><text x="56" y="76" class="t"><tspan class="k">const</tspan><tspan class="w"> angelina </tspan><tspan class="p">= {</tspan></text>
+  <text x="24"  y="100" class="t n">2</text><text x="82" y="100" class="t"><tspan class="k">nombre</tspan><tspan class="p">: </tspan><tspan class="s">"Angelina Contini"</tspan><tspan class="p">,</tspan></text>
+  <text x="24"  y="124" class="t n">3</text><text x="82" y="124" class="t"><tspan class="k">estudio</tspan><tspan class="p">: </tspan><tspan class="s">"Tecnólogo en Informática · UTEC"</tspan><tspan class="p">,</tspan></text>
+  <text x="24"  y="148" class="t n">4</text><text x="82" y="148" class="t"><tspan class="k">intereses</tspan><tspan class="p">: [</tspan><tspan class="s">"programación"</tspan><tspan class="p">, </tspan><tspan class="s">"robótica"</tspan><tspan class="p">, </tspan><tspan class="s">"innovación"</tspan><tspan class="p">],</tspan></text>
+  <text x="24"  y="172" class="t n">5</text><text x="82" y="172" class="t"><tspan class="k">ahora</tspan><tspan class="p">: </tspan><tspan class="s">"armando mi portfolio"</tspan><tspan class="cur"> █</tspan></text>
+  <text x="24"  y="196" class="t n">6</text><text x="56" y="196" class="t p">};</text>
+</svg>
